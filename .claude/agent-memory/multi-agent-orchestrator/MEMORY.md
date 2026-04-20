@@ -1,0 +1,4 @@
+- [Locked expansion decisions](project_locked_decisions.md) — 7 P0/P1 decisions for the DemoAgents.Api expansion; authoritative copy in .claude/DECISIONS.md
+- [Phase plan shape](project_phase_plan.md) — 10-phase expansion roadmap; which P2 questions stay deferred until which phase
+- [Bash unreliability](feedback_bash_unreliable.md) — specialist agents should prefer Read/Glob/Grep/Write/Edit over shell in this environment
+- [Project conventions to preserve](feedback_preserve_conventions.md) — record DTOs, primary-ctor DI, controller→DbContext stay until Phase 10
